@@ -1,0 +1,542 @@
+{
+  "trained_at": "2026-12-01 12:25:38",
+  "dsp_config": {
+    "sr": 16000,
+    "n_fft": 1024,
+    "hop_length": 512,
+    "n_mels": 64,
+    "n_mfcc": 13,
+    "include_delta": true,
+    "include_spectral": true
+  },
+  "rf_params": {
+    "n_estimators": 200,
+    "max_depth": 12,
+    "min_samples_leaf": 2,
+    "class_weight": "balanced"
+  },
+  "dataset_summary": {
+    "total_clips": 240,
+    "n_normal": 144,
+    "n_abnormal": 96,
+    "n_train": 180,
+    "n_test": 60,
+    "n_features": 58,
+    "fan_ids": [
+      "id_00",
+      "id_02",
+      "id_04",
+      "id_06"
+    ],
+    "snr_levels": [
+      -6,
+      0,
+      6
+    ],
+    "sr": 16000,
+    "duration_s": 2.0
+  },
+  "primary_metrics": {
+    "accuracy": 0.9,
+    "precision": 0.9091,
+    "recall": 0.8333,
+    "f1": 0.8696,
+    "balanced_accuracy": 0.8889,
+    "roc_auc": 0.963
+  },
+  "confusion_matrix": [
+    [
+      34,
+      2
+    ],
+    [
+      4,
+      20
+    ]
+  ],
+  "roc_curve": {
+    "fpr": [
+      0.0,
+      0.0,
+      0.0,
+      0.02778,
+      0.02778,
+      0.08333,
+      0.08333,
+      0.11111,
+      0.11111,
+      0.41667,
+      0.47222,
+      0.52778,
+      0.52778,
+      1.0
+    ],
+    "tpr": [
+      0.0,
+      0.04167,
+      0.75,
+      0.75,
+      0.83333,
+      0.83333,
+      0.875,
+      0.875,
+      0.95833,
+      0.95833,
+      0.95833,
+      0.95833,
+      1.0,
+      1.0
+    ]
+  },
+  "top_features": [
+    {
+      "feature": "MFCC_4_Mean",
+      "importance": 0.16019
+    },
+    {
+      "feature": "MFCC_6_Mean",
+      "importance": 0.05252
+    },
+    {
+      "feature": "Spectral_Rolloff",
+      "importance": 0.04765
+    },
+    {
+      "feature": "Delta_MFCC_1_Std",
+      "importance": 0.03607
+    },
+    {
+      "feature": "MFCC_3_Mean",
+      "importance": 0.03272
+    },
+    {
+      "feature": "MFCC_2_Std",
+      "importance": 0.0316
+    },
+    {
+      "feature": "Delta_MFCC_9_Std",
+      "importance": 0.028
+    },
+    {
+      "feature": "MFCC_5_Mean",
+      "importance": 0.02475
+    },
+    {
+      "feature": "MFCC_2_Mean",
+      "importance": 0.02441
+    },
+    {
+      "feature": "MFCC_6_Std",
+      "importance": 0.02405
+    },
+    {
+      "feature": "MFCC_5_Std",
+      "importance": 0.02251
+    },
+    {
+      "feature": "Delta_MFCC_2_Std",
+      "importance": 0.02223
+    },
+    {
+      "feature": "Delta_MFCC_5_Std",
+      "importance": 0.0215
+    },
+    {
+      "feature": "MFCC_11_Mean",
+      "importance": 0.01993
+    },
+    {
+      "feature": "MFCC_13_Std",
+      "importance": 0.0191
+    }
+  ],
+  "per_snr": [
+    {
+      "snr_db": -6,
+      "snr_label": "-6 dB",
+      "n_samples": 20,
+      "accuracy": 0.75,
+      "precision": 0.8,
+      "recall": 0.5,
+      "f1": 0.6154,
+      "balanced_accuracy": 0.7083,
+      "roc_auc": 0.8333
+    },
+    {
+      "snr_db": 0,
+      "snr_label": "0 dB",
+      "n_samples": 20,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "balanced_accuracy": 1.0,
+      "roc_auc": 1.0
+    },
+    {
+      "snr_db": 6,
+      "snr_label": "+6 dB",
+      "n_samples": 20,
+      "accuracy": 0.95,
+      "precision": 0.8889,
+      "recall": 1.0,
+      "f1": 0.9412,
+      "balanced_accuracy": 0.9583,
+      "roc_auc": 1.0
+    }
+  ],
+  "per_id": [
+    {
+      "fan_id": "id_00",
+      "n_samples": 13,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "balanced_accuracy": 1.0,
+      "roc_auc": 1.0
+    },
+    {
+      "fan_id": "id_02",
+      "n_samples": 15,
+      "accuracy": 0.8,
+      "precision": 0.8571,
+      "recall": 0.75,
+      "f1": 0.8,
+      "balanced_accuracy": 0.8036,
+      "roc_auc": 0.9464
+    },
+    {
+      "fan_id": "id_04",
+      "n_samples": 12,
+      "accuracy": 0.9167,
+      "precision": 1.0,
+      "recall": 0.8,
+      "f1": 0.8889,
+      "balanced_accuracy": 0.9,
+      "roc_auc": 0.9143
+    },
+    {
+      "fan_id": "id_06",
+      "n_samples": 20,
+      "accuracy": 0.9,
+      "precision": 0.8333,
+      "recall": 0.8333,
+      "f1": 0.8333,
+      "balanced_accuracy": 0.881,
+      "roc_auc": 0.9762
+    }
+  ],
+  "cross_id": {
+    "train_ids": [
+      "id_00",
+      "id_02",
+      "id_04"
+    ],
+    "test_id": "id_06",
+    "accuracy": 0.9,
+    "precision": 1.0,
+    "recall": 0.75,
+    "f1": 0.8571,
+    "balanced_accuracy": 0.875,
+    "roc_auc": 0.9606
+  },
+  "model_comparison": [
+    {
+      "model": "Random Forest (Utama)",
+      "fit_time_s": 0.905,
+      "accuracy": 0.9,
+      "precision": 0.9091,
+      "recall": 0.8333,
+      "f1": 0.8696,
+      "balanced_accuracy": 0.8889,
+      "roc_auc": 0.963
+    },
+    {
+      "model": "SVM (RBF)",
+      "fit_time_s": 0.048,
+      "accuracy": 0.9,
+      "precision": 0.9091,
+      "recall": 0.8333,
+      "f1": 0.8696,
+      "balanced_accuracy": 0.8889,
+      "roc_auc": 0.9421
+    },
+    {
+      "model": "k-NN (k=5)",
+      "fit_time_s": 0.006,
+      "accuracy": 0.7667,
+      "precision": 0.7778,
+      "recall": 0.5833,
+      "f1": 0.6667,
+      "balanced_accuracy": 0.7361,
+      "roc_auc": 0.8681
+    },
+    {
+      "model": "Logistic Regression",
+      "fit_time_s": 0.021,
+      "accuracy": 0.8833,
+      "precision": 0.8696,
+      "recall": 0.8333,
+      "f1": 0.8511,
+      "balanced_accuracy": 0.875,
+      "roc_auc": 0.9664
+    }
+  ],
+  "rf_sweep": [
+    {
+      "n_estimators": 50,
+      "max_depth": "6",
+      "fit_time_s": 0.243,
+      "accuracy": 0.9,
+      "precision": 0.95,
+      "recall": 0.7917,
+      "f1": 0.8636,
+      "balanced_accuracy": 0.8819,
+      "roc_auc": 0.9734
+    },
+    {
+      "n_estimators": 50,
+      "max_depth": "12",
+      "fit_time_s": 0.227,
+      "accuracy": 0.9,
+      "precision": 0.9091,
+      "recall": 0.8333,
+      "f1": 0.8696,
+      "balanced_accuracy": 0.8889,
+      "roc_auc": 0.963
+    },
+    {
+      "n_estimators": 50,
+      "max_depth": "None",
+      "fit_time_s": 0.231,
+      "accuracy": 0.9,
+      "precision": 0.9091,
+      "recall": 0.8333,
+      "f1": 0.8696,
+      "balanced_accuracy": 0.8889,
+      "roc_auc": 0.963
+    },
+    {
+      "n_estimators": 100,
+      "max_depth": "6",
+      "fit_time_s": 0.472,
+      "accuracy": 0.9,
+      "precision": 0.95,
+      "recall": 0.7917,
+      "f1": 0.8636,
+      "balanced_accuracy": 0.8819,
+      "roc_auc": 0.9641
+    },
+    {
+      "n_estimators": 100,
+      "max_depth": "12",
+      "fit_time_s": 0.52,
+      "accuracy": 0.9167,
+      "precision": 0.9524,
+      "recall": 0.8333,
+      "f1": 0.8889,
+      "balanced_accuracy": 0.9028,
+      "roc_auc": 0.9664
+    },
+    {
+      "n_estimators": 100,
+      "max_depth": "None",
+      "fit_time_s": 0.44,
+      "accuracy": 0.9167,
+      "precision": 0.9524,
+      "recall": 0.8333,
+      "f1": 0.8889,
+      "balanced_accuracy": 0.9028,
+      "roc_auc": 0.9664
+    },
+    {
+      "n_estimators": 200,
+      "max_depth": "6",
+      "fit_time_s": 1.056,
+      "accuracy": 0.9,
+      "precision": 0.95,
+      "recall": 0.7917,
+      "f1": 0.8636,
+      "balanced_accuracy": 0.8819,
+      "roc_auc": 0.9699
+    },
+    {
+      "n_estimators": 200,
+      "max_depth": "12",
+      "fit_time_s": 0.838,
+      "accuracy": 0.9,
+      "precision": 0.9091,
+      "recall": 0.8333,
+      "f1": 0.8696,
+      "balanced_accuracy": 0.8889,
+      "roc_auc": 0.963
+    },
+    {
+      "n_estimators": 200,
+      "max_depth": "None",
+      "fit_time_s": 0.94,
+      "accuracy": 0.9,
+      "precision": 0.9091,
+      "recall": 0.8333,
+      "f1": 0.8696,
+      "balanced_accuracy": 0.8889,
+      "roc_auc": 0.963
+    },
+    {
+      "n_estimators": 300,
+      "max_depth": "6",
+      "fit_time_s": 1.935,
+      "accuracy": 0.9,
+      "precision": 0.95,
+      "recall": 0.7917,
+      "f1": 0.8636,
+      "balanced_accuracy": 0.8819,
+      "roc_auc": 0.9745
+    },
+    {
+      "n_estimators": 300,
+      "max_depth": "12",
+      "fit_time_s": 1.276,
+      "accuracy": 0.9167,
+      "precision": 0.9524,
+      "recall": 0.8333,
+      "f1": 0.8889,
+      "balanced_accuracy": 0.9028,
+      "roc_auc": 0.9722
+    },
+    {
+      "n_estimators": 300,
+      "max_depth": "None",
+      "fit_time_s": 2.012,
+      "accuracy": 0.9167,
+      "precision": 0.9524,
+      "recall": 0.8333,
+      "f1": 0.8889,
+      "balanced_accuracy": 0.9028,
+      "roc_auc": 0.9722
+    }
+  ],
+  "dsp_sweep": [
+    {
+      "n_fft": 512,
+      "hop_length": 256,
+      "delta_f_hz": 31.25,
+      "n_mfcc": 13,
+      "n_features": 58,
+      "accuracy": 0.8333,
+      "precision": 0.8889,
+      "recall": 0.6667,
+      "f1": 0.7619,
+      "balanced_accuracy": 0.8056,
+      "roc_auc": 0.9248
+    },
+    {
+      "n_fft": 512,
+      "hop_length": 256,
+      "delta_f_hz": 31.25,
+      "n_mfcc": 20,
+      "n_features": 86,
+      "accuracy": 0.8333,
+      "precision": 0.8889,
+      "recall": 0.6667,
+      "f1": 0.7619,
+      "balanced_accuracy": 0.8056,
+      "roc_auc": 0.9421
+    },
+    {
+      "n_fft": 1024,
+      "hop_length": 512,
+      "delta_f_hz": 15.62,
+      "n_mfcc": 13,
+      "n_features": 58,
+      "accuracy": 0.9,
+      "precision": 0.9091,
+      "recall": 0.8333,
+      "f1": 0.8696,
+      "balanced_accuracy": 0.8889,
+      "roc_auc": 0.963
+    },
+    {
+      "n_fft": 1024,
+      "hop_length": 512,
+      "delta_f_hz": 15.62,
+      "n_mfcc": 20,
+      "n_features": 86,
+      "accuracy": 0.95,
+      "precision": 1.0,
+      "recall": 0.875,
+      "f1": 0.9333,
+      "balanced_accuracy": 0.9375,
+      "roc_auc": 0.9803
+    },
+    {
+      "n_fft": 2048,
+      "hop_length": 1024,
+      "delta_f_hz": 7.81,
+      "n_mfcc": 13,
+      "n_features": 58,
+      "accuracy": 0.9667,
+      "precision": 1.0,
+      "recall": 0.9167,
+      "f1": 0.9565,
+      "balanced_accuracy": 0.9583,
+      "roc_auc": 0.9769
+    },
+    {
+      "n_fft": 2048,
+      "hop_length": 1024,
+      "delta_f_hz": 7.81,
+      "n_mfcc": 20,
+      "n_features": 86,
+      "accuracy": 0.9667,
+      "precision": 1.0,
+      "recall": 0.9167,
+      "f1": 0.9565,
+      "balanced_accuracy": 0.9583,
+      "roc_auc": 0.9826
+    }
+  ],
+  "samples": [
+    {
+      "filename": "sample_normal_6dB.wav",
+      "path": "data/samples/sample_normal_6dB.wav",
+      "display_label": "Kipas Normal (+6 dB \u00b7 Lingkungan Tenang)",
+      "true_label": "normal",
+      "fan_id": "id_06",
+      "snr_db": 6,
+      "anomaly_type": "none",
+      "test_pred_prob": 0.0764
+    },
+    {
+      "filename": "sample_normal_neg6dB.wav",
+      "path": "data/samples/sample_normal_neg6dB.wav",
+      "display_label": "Kipas Normal (-6 dB \u00b7 Bising Panel Tinggi)",
+      "true_label": "normal",
+      "fan_id": "id_04",
+      "snr_db": -6,
+      "anomaly_type": "none",
+      "test_pred_prob": 0.1883
+    },
+    {
+      "filename": "sample_abnormal_highfreq_0dB.wav",
+      "path": "data/samples/sample_abnormal_highfreq_0dB.wav",
+      "display_label": "Kipas Abnormal (0 dB \u00b7 Pola Bising Frekuensi Tinggi)",
+      "true_label": "abnormal",
+      "fan_id": "id_02",
+      "snr_db": 0,
+      "anomaly_type": "highfreq_roughness",
+      "test_pred_prob": 0.85
+    },
+    {
+      "filename": "sample_abnormal_rattle_6dB.wav",
+      "path": "data/samples/sample_abnormal_rattle_6dB.wav",
+      "display_label": "Kipas Abnormal (+6 dB \u00b7 Pola Getaran/Rattle)",
+      "true_label": "abnormal",
+      "fan_id": "id_00",
+      "snr_db": 6,
+      "anomaly_type": "intermittent_rattle",
+      "test_pred_prob": 0.8168
+    }
+  ]
+}
