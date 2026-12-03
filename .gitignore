@@ -5,3 +5,12 @@ __pycache__/
 .tmp/
 .DS_Store
 Thumbs.db
+*.mp4
+poster_assets/
+poster_assets_v2/
+poster_assets_v3/
+poster_assets_v4/
+motion_presentasi/
+Naskah_*.pdf
+Poster_*.png
+Poster_*.pdf
